@@ -1,0 +1,8 @@
+streamlit
+rapidocr
+onnxruntime
+pymupdf
+pillow
+numpy
+scikit-learn
+ollama
